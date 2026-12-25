@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!package.json
+!flows.json
+!docs/
+!docs/*.png
+!docs/*.gif
